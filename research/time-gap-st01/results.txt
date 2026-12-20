@@ -1,0 +1,8 @@
+Verified states: 4096 schedule-target pairs: 59049
+case ticks work final_index first_hit
+before 577 577 577 None
+continuous 600 600 600 578
+resume 606 600 600 583
+restart 606 600 0 None
+wait 606 577 577 None
+after_reset 579 578 0 578
